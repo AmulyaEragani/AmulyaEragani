@@ -27,43 +27,53 @@ Right now, I'm focused on projects that connect AI with culture, cybersecurity, 
 
 ## 📚 Skills I Use Often
 
-**Languages:**  
-- Python – for machine learning, scripting, and backend APIs  
-- C++ – for DSA and system-level understanding  
-- Java – for object-oriented concepts and academic practice  
+Programming Languages
 
-**Machine Learning & Data:**  
-- Scikit-learn, XGBoost – for classification and prediction models  
-- Pandas & NumPy – for data preprocessing and manipulation  
-- TensorFlow & Keras (basic) – for experiments with deep learning  
+Python – backend development, automation, and data-driven applications
+C++ – high-performance algorithms and system-level programming
+Java – scalable, object-oriented application development
 
-**Web & App Development:**  
-- Flask – building RESTful APIs and lightweight backend services  
-- Streamlit – for quick and interactive ML dashboards and apps  
-- HTML/CSS – for basic frontend structure and UI tweaks  
+Machine Learning & Data Engineering
+Model Development & Optimization: Regression, classification, ensemble methods, cross-validation, hyperparameter tuning
+Deep Learning: Building and experimenting with neural network architectures using TensorFlow/Keras
+Data Engineering: Data cleaning, feature engineering, and large-scale data pipelines using Python
+Data Handling & Processing: Efficient numerical operations, vectorized computations, and structured data workflows
+Database & Querying: SQL for analytical queries, data extraction, and relational schema design
+Model Evaluation & Deployment: Performance metrics, validation workflows, and preparing models for API-based integration
 
-**Tools & Platforms:**  
-- Git & GitHub – for version control and collaborative development  
-- VS Code – main development environment  
-- Canva – for designing posters, report covers, UI ideas  
-- Google Sheets & Forms – for survey-based research data collection
+Backend & API Development
+Flask & FastAPI – RESTful API design, microservices, and backend logic
+PostgreSQL / MySQL – database design, optimization, and integration
+JWT, OAuth2 – secure authentication and authorization workflows
 
----
+Systems & DevOps
+Git & GitHub – version control, branching strategies, and collaboration
+GitHub Actions – CI/CD pipelines and automated deployments
+Docker – containerization and environment reproducibility
+Linux – command-line operations, shell scripting, and server management
+
+Software Development Practices
+Agile & Scrum – iterative development and sprint-based execution
+API Documentation (Swagger / OpenAPI) – clean, standardized API specs
+Unit Testing (PyTest / JUnit) – test-driven and reliable development
 
 ## 🎯 Goals
 
 - Make useful projects that people actually use  
 - Build fast and simple tools that don't need fancy setups  
 - Learn deeply, share openly, and keep shipping ideas  
-- Publish research with zero budget, but full clarity
+- Publish my own research paper
+- To secure internships or project opportunities where I can apply my skills and learn from real industry work.
 
 ---
 
 ## 🌱 How I Learn
 
-I don’t just want answers—I want to understand the **why** behind every step.  
-Whether it’s XGBoost, binary math, or UI design—I like learning like a story, with real flow.  
-If it clicks in real life, I remember it forever.
+I learn by taking big, scary concepts and chopping them into bite-sized, non-threatening pieces. 
+Then I practice them until my brain finally decides to cooperate. I ask for feedback early—before 
+I go too far down the wrong road and create accidental disasters. I rely on clear, structured resources
+that actually make sense. And above all, I keep updating my skills because technology changes faster than my
+sleep schedule.
 
 ---
 
