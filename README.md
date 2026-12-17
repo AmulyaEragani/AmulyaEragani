@@ -1,86 +1,148 @@
-# 👋 Hi, I'm Amulya
+# Hey, I'm Amulya 👋
 
-I’m a B.Tech Data Science student who learns by building and explains with real-life examples. I believe tech isn’t just about solving problems—it’s about solving the *right* ones.  
+**CSE (Data Science) Student | Developer | Curious about AI & Research**
 
-Right now, I'm focused on projects that connect AI with culture, cybersecurity, and career-building. Most of what I do is self-driven, low-budget, and high-impact.
+I’m a B.Tech Computer Science (Data Science) student graduating in 2027.
+I enjoy building things that make me curious—whether it’s an AI model
+that spots suspicious network activity or an application that brings
+data and people together.
 
----
+I like understanding how the pieces fit, figuring out why something
+isn't working, and turning ideas into projects I can learn from and
+keep improving.
 
-## 🛠 What I’m Working On
-
-🔒 **Intelligent Intrusion Detection System (IDS)**  
-- Real-time detection of DoS, DDoS, brute force, port scan & zero-day attacks  
-- Using XGBoost for smart classification  
-- Built with Flask API + simulated network data  
-
-🌾 **My Village, My Story**  
-- AI-powered storytelling app for rural voices  
-- Built with Streamlit for easy multilingual input  
-- Streak tracker, fun UI elements, low bandwidth friendly  
-
-🎯 **Resume Ranker & Career Companion**  
-- Helps users analyze resumes and find skill gaps  
-- Career suggestions based on NLP + simple inputs  
-- Designed for students like me who are figuring things out  
+🌐 **Explore my work:** [amulya-eragani-portfolio.vercel.app](https://amulya-eragani-portfolio.vercel.app)
 
 ---
 
-## 📚 Skills I Use Often
+## 🔭 What I'm Exploring Right Now
 
-Programming Languages
+### 🏥 Clinical Entity Linking with SNOMED CT
 
-Python – backend development, automation, and data-driven applications
-C++ – high-performance algorithms and system-level programming
-Java – scalable, object-oriented application development
+Clinical notes can describe the same medical concept in many different
+ways. I’m exploring how to connect those mentions to standardized
+SNOMED CT concepts using a combination of retrieval and contextual
+ranking.
 
-Machine Learning & Data Engineering
-Model Development & Optimization: Regression, classification, ensemble methods, cross-validation, hyperparameter tuning
-Deep Learning: Building and experimenting with neural network architectures using TensorFlow/Keras
-Data Engineering: Data cleaning, feature engineering, and large-scale data pipelines using Python
-Data Handling & Processing: Efficient numerical operations, vectorized computations, and structured data workflows
-Database & Querying: SQL for analytical queries, data extraction, and relational schema design
-Model Evaluation & Deployment: Performance metrics, validation workflows, and preparing models for API-based integration
+I’m interested in the research behind this problem: how to find the
+right candidates, handle ambiguity, and evaluate whether a model
+generalizes.
 
-Backend & API Development
-Flask & FastAPI – RESTful API design, microservices, and backend logic
-PostgreSQL / MySQL – database design, optimization, and integration
-JWT, OAuth2 – secure authentication and authorization workflows
+### 🚀 ML Deployment Platform
 
-Systems & DevOps
-Git & GitHub – version control, branching strategies, and collaboration
-GitHub Actions – CI/CD pipelines and automated deployments
-Docker – containerization and environment reproducibility
-Linux – command-line operations, shell scripting, and server management
+I'm planning a platform that makes it easier to take an ML model beyond
+a notebook and serve predictions through an API.
 
-Software Development Practices
-Agile & Scrum – iterative development and sprint-based execution
-API Documentation (Swagger / OpenAPI) – clean, standardized API specs
-Unit Testing (PyTest / JUnit) – test-driven and reliable development
-
-## 🎯 Goals
-
-- Make useful projects that people actually use  
-- Build fast and simple tools that don't need fancy setups  
-- Learn deeply, share openly, and keep shipping ideas  
-- Publish my own research paper
-- To secure internships or project opportunities where I can apply my skills and learn from real industry work.
+This is my chance to learn more about the engineering around ML:
+deployment, Docker, CI/CD, and what it takes to make a model usable.
 
 ---
 
-## 🌱 How I Learn
+## 🧩 Projects I've Worked On
 
-I learn by taking big, scary concepts and chopping them into bite-sized, non-threatening pieces. 
-Then I practice them until my brain finally decides to cooperate. I ask for feedback early—before 
-I go too far down the wrong road and create accidental disasters. I rely on clear, structured resources
-that actually make sense. And above all, I keep updating my skills because technology changes faster than my
-sleep schedule.
+### 🔒 AI-Based Intrusion Detection System
+
+How can machine learning help identify suspicious network traffic?
+
+I worked on an intrusion detection pipeline using the **CICIDS2017
+dataset**, exploring data preprocessing, feature selection, XGBoost,
+and model evaluation across attack categories. This work also led to a
+co-authored research publication on ensemble learning for intrusion
+detection.
+
+**Tools:** Python · XGBoost · Scikit-learn
+
+### 🤖 TalentScout AI
+
+A talent market research platform that turns natural language
+requirements into structured research reports.
+
+I explored agent workflows that combine search, structured outputs,
+clarification, and human review to make research more useful and
+traceable.
+
+**Tools:** Python · LangGraph · LangChain · FastAPI
+
+### 🧪 Clinical Trial Management System
+
+A full-stack application for organizing and exploring clinical trial
+information. I worked on the interface, APIs, database integration,
+and workflows for finding study records.
+
+**Tools:** React · Node.js · Express · MongoDB
+
+### 💼 Financial Advisor Management System
+
+An application for managing advisors, clients, portfolios, and
+securities. This project helped me connect backend design, relational
+data, REST APIs, and a React interface into one workflow.
+
+**Tools:** Java · Spring Boot · React · SQL
 
 ---
 
-## 💬 A Line That Sums Me Up
+## 🛠️ What I Work With
+
+💻 **Programming:** Python, Java, JavaScript and SQL
+
+🌐 **Full-Stack Development:** React, Node.js, Express and Spring Boot
+for building interfaces, backend services and REST APIs
+
+🗄️ **Databases:** MySQL and MongoDB for designing, storing and
+working with application data
+
+🧠 **Machine Learning & NLP:** Scikit-learn, XGBoost, TensorFlow,
+Keras, embeddings and semantic search
+
+🤖 **AI Application Development:** FastAPI, Flask, LangChain and
+LangGraph for exploring model integration and agent workflows
+
+⚙️ **Development Tools:** Git, GitHub, Docker, VS Code and Jupyter
+
+I'm currently learning more about CI/CD and deploying applications,
+alongside strengthening my problem-solving and system design skills.
+
+---
+
+## 🌱 A Little About Me
+
+I'm Amulya, a Data Science student who enjoys the process of turning
+“what if?” into something real. I'm curious about how things work beneath
+the surface—whether that's an AI model, an application, or a problem I
+haven't figured out yet.
+
+I don't always get things right on the first try. I break problems down,
+experiment, ask questions, and keep going until the pieces start to make
+sense. For me, building projects is as much about discovering what I
+don't know as it is about creating something useful.
+
+Beyond my laptop, you'll probably find me painting, taking care of my
+plants, dancing, singing unusual songs, or picking up a few Japanese
+words. 🎨🌱💃🎶
+
+---
+
+## 🎯 Where I Want to Go
+
+- Build AI that solves real problems and understand what happens behind
+  every prediction—not just call an API and hope for the best.
+- Explore how AI can make sense of medical language and contribute
+  research of my own.
+- Grow into an engineer who can take an idea all the way from an
+  experiment to an application people can actually use.
+- Keep learning from people with different experiences, take on
+  challenges that push me, and build a career I’m proud of.
+
+---
+
+## 💬 Let's Connect
+
+If you're working on AI, research, or a project that solves an
+interesting problem, I'd love to connect.
+
+🌐 [My Portfolio](https://amulya-eragani-portfolio.vercel.app)  
+📧 [Email me](mailto:amulyaeragani@gmail.com)
 
 > “Build what matters. Learn like a river. Stay rooted, aim high.”
 
----
-
-Thanks for visiting ✨
+Thanks for stopping by ✨
